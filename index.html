@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIFA World Cup 2026 Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-bar__brand">FIFA WORLD CUP 2026</div>
+    <nav class="top-bar__nav" aria-label="Primary">
+      <a href="#panel-about">Overview</a>
+      <a href="#panel-stats">Statistics</a>
+      <a href="#panel-prediction">Prediction</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="hero__kicker">MEN'S TOURNAMENT</p>
+    <h1>WORLD CUP 2026</h1>
+    <p class="hero__summary">
+      A clean, high-contrast tournament hub inspired by the official FIFA visual direction:
+      bold blocks, hard edges, and clear information hierarchy.
+    </p>
+    <div class="hero__meta">
+      <div>
+        <span class="meta-label">Hosts</span>
+        <strong>USA, MEXICO, CANADA</strong>
+      </div>
+      <div>
+        <span class="meta-label">Teams</span>
+        <strong>48 NATIONAL TEAMS</strong>
+      </div>
+      <div>
+        <span class="meta-label">Matches</span>
+        <strong>104 FIXTURES</strong>
+      </div>
+    </div>
+  </section>
+
+  <main class="layout">
+    <div class="tabs" role="tablist" aria-label="World Cup sections">
+      <button
+        id="tab-about"
+        class="tab-button active"
+        type="button"
+        role="tab"
+        aria-controls="panel-about"
+        aria-selected="true"
+        data-target="about"
+      >
+        About
+      </button>
+      <button
+        id="tab-stats"
+        class="tab-button"
+        type="button"
+        role="tab"
+        aria-controls="panel-stats"
+        aria-selected="false"
+        data-target="stats"
+      >
+        World Cup Statistics
+      </button>
+      <button
+        id="tab-prediction"
+        class="tab-button"
+        type="button"
+        role="tab"
+        aria-controls="panel-prediction"
+        aria-selected="false"
+        data-target="prediction"
+      >
+        Predicted Winner
+      </button>
+    </div>
+
+    <section id="panel-about" class="tab-panel active" role="tabpanel" aria-labelledby="tab-about">
+      <h2>Tournament Overview</h2>
+      <p>
+        The FIFA World Cup is football's largest international competition and the most watched
+        sporting event worldwide. The 2026 edition marks the first 48-team format in tournament history.
+      </p>
+      <p>
+        With a three-country host model and expanded match calendar, World Cup 2026 is designed to deliver
+        broader regional access and stronger global participation than any previous edition.
+      </p>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>Start Year</h3>
+          <p class="value">1930</p>
+          <p>First tournament held in Uruguay.</p>
+        </article>
+        <article class="info-card">
+          <h3>Cadence</h3>
+          <p class="value">4 YEARS</p>
+          <p>Held every four years under FIFA governance.</p>
+        </article>
+        <article class="info-card">
+          <h3>Scale</h3>
+          <p class="value">48 TEAMS</p>
+          <p>Largest finals competition in history.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="panel-stats" class="tab-panel" role="tabpanel" aria-labelledby="tab-stats" hidden>
+      <h2>World Cup Statistics</h2>
+      <div class="stats-grid">
+        <article class="stat-tile">
+          <p class="stat-label">Tournaments Played</p>
+          <p class="stat-number">22</p>
+        </article>
+        <article class="stat-tile">
+          <p class="stat-label">Finals Matches</p>
+          <p class="stat-number">964</p>
+        </article>
+        <article class="stat-tile">
+          <p class="stat-label">Goals Scored</p>
+          <p class="stat-number">2,720</p>
+        </article>
+        <article class="stat-tile">
+          <p class="stat-label">Unique Winners</p>
+          <p class="stat-number">8</p>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <h3>Most Successful Nations</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Nation</th>
+              <th>Titles</th>
+              <th>Runner-up Finishes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Brazil</td><td>5</td><td>2</td></tr>
+            <tr><td>Germany</td><td>4</td><td>4</td></tr>
+            <tr><td>Italy</td><td>4</td><td>2</td></tr>
+            <tr><td>Argentina</td><td>3</td><td>3</td></tr>
+            <tr><td>France</td><td>2</td><td>2</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-prediction" class="tab-panel" role="tabpanel" aria-labelledby="tab-prediction" hidden>
+      <h2>Predicted Winner</h2>
+      <article class="winner-card">
+        <p class="winner-tag">Current model favorite</p>
+        <h3>Brazil</h3>
+        <p>
+          Strong attacking depth, proven tournament composure, and sustained player quality
+          place Brazil at the top of this early projection model.
+        </p>
+      </article>
+
+      <div class="odds-list" aria-label="Top contender probabilities">
+        <div class="odds-row">
+          <div class="odds-row__head"><span>Brazil</span><span>29%</span></div>
+          <div class="bar"><div class="fill" data-odds="29"></div></div>
+        </div>
+        <div class="odds-row">
+          <div class="odds-row__head"><span>France</span><span>25%</span></div>
+          <div class="bar"><div class="fill" data-odds="25"></div></div>
+        </div>
+        <div class="odds-row">
+          <div class="odds-row__head"><span>Argentina</span><span>21%</span></div>
+          <div class="bar"><div class="fill" data-odds="21"></div></div>
+        </div>
+        <div class="odds-row">
+          <div class="odds-row__head"><span>England</span><span>14%</span></div>
+          <div class="bar"><div class="fill" data-odds="14"></div></div>
+        </div>
+        <div class="odds-row">
+          <div class="odds-row__head"><span>Spain</span><span>11%</span></div>
+          <div class="bar"><div class="fill" data-odds="11"></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
