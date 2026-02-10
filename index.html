@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Cup Color Carnival</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="ribbon ribbon-a"></div>
+    <div class="ribbon ribbon-b"></div>
+    <div class="ribbon ribbon-c"></div>
+    <div class="bubbles" id="bubbles"></div>
+  </div>
+
+  <header class="hero">
+    <p class="event-badge">FIFA WORLD CUP 2026</p>
+    <h1>World Cup Color Carnival</h1>
+    <p class="intro">
+      A lively, bubbly celebration page inspired by bold World Cup graphics.
+      Explore tournament background, iconic statistics, and a current prediction for the next champion.
+    </p>
+  </header>
+
+  <main class="shell">
+    <div class="tabs" role="tablist" aria-label="World Cup tabs">
+      <button id="tab-about" class="tab-button active" type="button" role="tab" aria-controls="panel-about" aria-selected="true" data-target="about">
+        About
+      </button>
+      <button id="tab-stats" class="tab-button" type="button" role="tab" aria-controls="panel-stats" aria-selected="false" data-target="stats">
+        World Cup Statistics
+      </button>
+      <button id="tab-prediction" class="tab-button" type="button" role="tab" aria-controls="panel-prediction" aria-selected="false" data-target="prediction">
+        Predicted Winner
+      </button>
+    </div>
+
+    <section id="panel-about" class="tab-panel active" role="tabpanel" aria-labelledby="tab-about">
+      <h2>About the Tournament</h2>
+      <p>
+        The FIFA World Cup is the most watched football tournament on Earth and is held every four years.
+        Nations from every continent compete through qualification stages for a chance to lift football's
+        biggest trophy on the global stage.
+      </p>
+      <p>
+        The 2026 edition expands the final tournament to 48 teams and will be hosted across the United States,
+        Mexico, and Canada. This page uses energetic motion and bold color to reflect the atmosphere of the event.
+      </p>
+      <div class="chip-row">
+        <span class="chip">Started: 1930</span>
+        <span class="chip">Cadence: Every 4 Years</span>
+        <span class="chip">2026 Hosts: USA / Mexico / Canada</span>
+      </div>
+    </section>
+
+    <section id="panel-stats" class="tab-panel" role="tabpanel" aria-labelledby="tab-stats" hidden>
+      <h2>World Cup Statistics</h2>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <h3>Total Tournaments</h3>
+          <p class="stat-value">22</p>
+          <p>World Cups played from 1930 to 2022.</p>
+        </article>
+        <article class="stat-card">
+          <h3>Total Matches</h3>
+          <p class="stat-value">964</p>
+          <p>All finals-stage matches in tournament history.</p>
+        </article>
+        <article class="stat-card">
+          <h3>Total Goals</h3>
+          <p class="stat-value">2,720</p>
+          <p>Goals scored in finals-stage history through 2022.</p>
+        </article>
+      </div>
+
+      <div class="table-wrap">
+        <h3>Most Successful Nations</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Nation</th>
+              <th>Titles</th>
+              <th>Runner-up Finishes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Brazil</td><td>5</td><td>2</td></tr>
+            <tr><td>Germany</td><td>4</td><td>4</td></tr>
+            <tr><td>Italy</td><td>4</td><td>2</td></tr>
+            <tr><td>Argentina</td><td>3</td><td>3</td></tr>
+            <tr><td>France</td><td>2</td><td>2</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="panel-prediction" class="tab-panel" role="tabpanel" aria-labelledby="tab-prediction" hidden>
+      <h2>Predicted Winner</h2>
+      <article class="prediction-callout">
+        <p class="prediction-label">Current projection</p>
+        <p class="prediction-team">Brazil</p>
+        <p>
+          Brazil's depth, attacking options, and historical consistency in major tournaments
+          make them an early favorite in this model snapshot.
+        </p>
+      </article>
+
+      <div class="odds-list">
+        <div class="odds-row" style="--odds:29%;">
+          <span>Brazil</span>
+          <span>29%</span>
+          <div class="bar"><div class="fill"></div></div>
+        </div>
+        <div class="odds-row" style="--odds:25%;">
+          <span>France</span>
+          <span>25%</span>
+          <div class="bar"><div class="fill"></div></div>
+        </div>
+        <div class="odds-row" style="--odds:21%;">
+          <span>Argentina</span>
+          <span>21%</span>
+          <div class="bar"><div class="fill"></div></div>
+        </div>
+        <div class="odds-row" style="--odds:14%;">
+          <span>England</span>
+          <span>14%</span>
+          <div class="bar"><div class="fill"></div></div>
+        </div>
+        <div class="odds-row" style="--odds:11%;">
+          <span>Spain</span>
+          <span>11%</span>
+          <div class="bar"><div class="fill"></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
