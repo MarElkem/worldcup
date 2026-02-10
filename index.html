@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIFA World Cup 2026</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Floating bubbles background -->
+  <div class="bubbles" aria-hidden="true">
+    <div class="bubble bubble-1"></div>
+    <div class="bubble bubble-2"></div>
+    <div class="bubble bubble-3"></div>
+    <div class="bubble bubble-4"></div>
+    <div class="bubble bubble-5"></div>
+    <div class="bubble bubble-6"></div>
+    <div class="bubble bubble-7"></div>
+    <div class="bubble bubble-8"></div>
+    <div class="bubble bubble-9"></div>
+    <div class="bubble bubble-10"></div>
+  </div>
+
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo-section">
+        <div class="trophy-icon">🏆</div>
+        <h1>FIFA World Cup<span class="year">2026</span></h1>
+      </div>
+      <nav class="tabs">
+        <button class="tab-btn active" data-tab="about">About</button>
+        <button class="tab-btn" data-tab="statistics">World Cup Statistics</button>
+        <button class="tab-btn" data-tab="predicted">Predicted Winner</button>
+      </nav>
+    </header>
+
+    <!-- Tab Content -->
+    <main class="content">
+      <!-- About Tab -->
+      <section id="about" class="tab-content active">
+        <div class="card animate-in">
+          <h2>About the World Cup</h2>
+          <p class="lead">The FIFA World Cup is the biggest sporting event on the planet—a celebration of football that unites billions across every continent.</p>
+          <div class="about-grid">
+            <div class="about-item">
+              <span class="about-icon">🌍</span>
+              <h3>Global Reach</h3>
+              <p>Over 200 nations compete in qualifying for the ultimate prize in football.</p>
+            </div>
+            <div class="about-item">
+              <span class="about-icon">🇺🇸🇨🇦🇲🇽</span>
+              <h3>2026 Hosts</h3>
+              <p>United States, Canada, and Mexico will host the first ever 48-team World Cup.</p>
+            </div>
+            <div class="about-item">
+              <span class="about-icon">⚽</span>
+              <h3>The Trophy</h3>
+              <p>The iconic gold trophy has been lifted by legends since 1974.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Statistics Tab -->
+      <section id="statistics" class="tab-content">
+        <div class="card animate-in">
+          <h2>World Cup Statistics</h2>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-number">5</div>
+              <div class="stat-label">Brazil Titles</div>
+              <p>Most World Cup wins</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">26</div>
+              <div class="stat-label">Total Editions</div>
+              <p>Since Uruguay 1930</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">3.5B+</div>
+              <div class="stat-label">Viewers</div>
+              <p>2022 Final audience</p>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">172</div>
+              <div class="stat-label">Goals</div>
+              <p>Qatar 2022 record</p>
+            </div>
+          </div>
+          <div class="winners-list">
+            <h3>Recent Champions</h3>
+            <ul>
+              <li><span class="year-badge">2022</span> Argentina 🇦🇷</li>
+              <li><span class="year-badge">2018</span> France 🇫🇷</li>
+              <li><span class="year-badge">2014</span> Germany 🇩🇪</li>
+              <li><span class="year-badge">2010</span> Spain 🇪🇸</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Predicted Winner Tab -->
+      <section id="predicted" class="tab-content">
+        <div class="card animate-in">
+          <h2>Predicted Winner</h2>
+          <p class="lead">Based on current form, squads, and historical performance</p>
+          <div class="prediction-showcase">
+            <div class="prediction-card">
+              <div class="prediction-flag">🇧🇷</div>
+              <h3>Brazil</h3>
+              <p class="prediction-percent">28%</p>
+              <p class="prediction-desc">Always favorites with their flair and attacking prowess</p>
+            </div>
+            <div class="prediction-card featured">
+              <div class="crown">👑</div>
+              <div class="prediction-flag">🇫🇷</div>
+              <h3>France</h3>
+              <p class="prediction-percent">24%</p>
+              <p class="prediction-desc">Defending form and stacked squad</p>
+            </div>
+            <div class="prediction-card">
+              <div class="prediction-flag">🇦🇷</div>
+              <h3>Argentina</h3>
+              <p class="prediction-percent">22%</p>
+              <p class="prediction-desc">Momentum from 2022 glory</p>
+            </div>
+          </div>
+          <p class="disclaimer">*Predictions are for entertainment and based on general analysis</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>FIFA World Cup 2026 — The Beautiful Game</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
